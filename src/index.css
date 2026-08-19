@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #FAF9F6;
+    color: #2D2926;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom Scrollbar and Geometric Utilities */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Theme Accent Utilities */
+.border-theme {
+  border-color: #2D2926;
+}
+.bg-theme-charcoal {
+  background-color: #2D2926;
+}
+.bg-theme-bone {
+  background-color: #FAF9F6;
+}
+.bg-theme-panel {
+  background-color: #F2F1ED;
+}
+.text-theme-red {
+  color: #E63946;
+}
+.bg-theme-red {
+  background-color: #E63946;
+}

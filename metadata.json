@@ -1,0 +1,6 @@
+{
+  "name": "Gastronomic Canvas",
+  "description": "Official Developer Landing Page, Bot Architecture Showcase, and Public Privacy Policy for Gastronomic Canvas Pinterest Automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
